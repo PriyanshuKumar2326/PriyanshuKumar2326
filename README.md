@@ -1,39 +1,173 @@
-# 💫 Hi 👋, I'm Priyanshu Kumar
-**A passionate MERN stack Developer || FullStack || from India**
+<h1 align="center">Hi 👋, I'm Priyanshu Kumar</h1>
+<h3 align="center">
+Full Stack MERN Developer | React • Node.js • TypeScript • Next.js
+</h3>
 
-Email Me 👉 ✉️ **priyanshu.official2326@gmail.com.com** For Collaboration/Project or Anything Else. 😊😊
+<p align="center">
+Building scalable web applications and continuously improving my problem-solving skills through Data Structures & Algorithms.
+</p>
 
+<p align="center">
+<a href="https://github.com/PriyanshuKumar2326">
+<img src="https://komarev.com/ghpvc/?username=PriyanshuKumar2326&label=Profile%20Views&color=0e75b6&style=flat"/>
+</a>
 
-- 🌱 **I’m currently learning:** FASTAPI
-- 📫 **How to reach me:** 8972208808 
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-100%2B%20Problems-orange?logo=leetcode"/>
+</a>
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-kumar-66028b229/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:priyanshu.official2326@gmail.com) 
-
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=PriyanshuKumar2326&theme=moltack&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=PriyanshuKumar2326&theme=moltack&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=PriyanshuKumar2326&theme=moltack&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=PriyanshuKumar2326&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=PriyanshuKumar2326&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<a href="https://github.com/PriyanshuKumar2326?tab=followers">
+<img src="https://img.shields.io/github/followers/PriyanshuKumar2326?label=Followers&style=social"/>
+</a>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=PriyanshuKumar2326&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 🚀 About Me
+
+- 💻 Full Stack MERN Developer
+- 🌱 Learning **FastAPI & PostgreSQL**
+- 📚 Solved **100+ LeetCode Problems**
+- 🔥 Interested in Backend Development & System Design
+- ⚡ Love building scalable web applications
+- 📍 India
+- 📧 **priyanshu.official2326@gmail.com**
+
+---
+
+# 🛠 Tech Stack
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap,vite"/>
+</p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi"/>
+</p>
+
+### Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres"/>
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel,npm"/>
+</p>
+
+---
+
+# 🌟 Featured Projects
+
+## 🎥 Short Video Streaming + E-Commerce Platform
+
+> MERN Stack • JWT • Redux Toolkit
+
+- Instagram Reels-style video feed
+- Product shopping inside videos
+- Secure Authentication
+- Responsive UI
+
+🔗 **Live Demo**
+🔗 **Source Code**
+
+---
+
+## 🤖 AI Chat Application
+
+> React • Node.js • AI API
+
+- Streaming AI responses
+- Modern UI
+- Markdown support
+- Responsive Design
+
+🔗 Live Demo
+🔗 GitHub
+
+---
+
+## ☕ Coffee Shop
+
+> React + Tailwind CSS
+
+- Dynamic cart
+- Responsive Design
+- Reusable Components
+
+🔗 Live Demo
+🔗 GitHub
+
+---
+
+# 📈 GitHub Analytics
+
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=PriyanshuKumar2326&show_icons=true&theme=tokyonight"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PriyanshuKumar2326&layout=compact&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=PriyanshuKumar2326&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 📊 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PriyanshuKumar2326&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=PriyanshuKumar2326&theme=tokyonight&column=4"/>
+
+</p>
+
+---
+
+# 🤝 Connect With Me
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/priyanshu-kumar-66028b229/">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="mailto:priyanshu.official2326@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+</p>
+
+---
+
+# 💡 Currently Working On
+
+✅ MERN Projects
+
+✅ FastAPI
+
+✅ PostgreSQL
+
+✅ System Design
+
+✅ Advanced DSA
